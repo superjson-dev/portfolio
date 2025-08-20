@@ -39,12 +39,11 @@ interface NavLinkProps {
 
 const NavLink: React.FC<NavLinkProps> = ({ id, label, activeSection }) => (
   <button
-    className={`px-4 py-2 text-sm md:text-base rounded-full transition-all duration-300 ${
-      activeSection === id
+    className={`px-4 py-2 text-sm md:text-base rounded-full transition-all duration-300 ${activeSection === id
         ? "bg-blue-500 text-white shadow-lg shadow-blue-500/30"
         : "text-gray-700 hover:text-blue-600 hover:bg-blue-50"
-    }`}
-    onClick={() => scrollToSection(id, () => {})}
+      }`}
+    onClick={() => scrollToSection(id, () => { })}
   >
     {label}
   </button>
@@ -95,9 +94,8 @@ const SocialLink: React.FC<SocialLinkProps> = ({ link }) => (
     href={link.href}
     target="_blank"
     rel="noopener noreferrer"
-    className={`flex items-center p-4 rounded-lg bg-white shadow-md hover:shadow-lg transition-all duration-300 ${
-      link.highlighted ? "border-2 border-blue-500" : "border border-gray-200"
-    }`}
+    className={`flex items-center p-4 rounded-lg bg-white shadow-md hover:shadow-lg transition-all duration-300 ${link.highlighted ? "border-2 border-blue-500" : "border border-gray-200"
+      }`}
     whileHover={{ scale: 1.05 }}
   >
     <div className="w-10 h-10 bg-blue-50 rounded-full flex items-center justify-center mr-3">
@@ -105,9 +103,8 @@ const SocialLink: React.FC<SocialLinkProps> = ({ link }) => (
     </div>
     <div>
       <p
-        className={`text-sm ${
-          link.highlighted ? "text-blue-600 font-semibold" : "text-gray-600"
-        }`}
+        className={`text-sm ${link.highlighted ? "text-blue-600 font-semibold" : "text-gray-600"
+          }`}
       >
         {link.name}
       </p>
@@ -223,9 +220,8 @@ export default function LightPortfolio({ isDarkMode, toggleDarkMode }: Props) {
   return (
     <div className="bg-gray-100 text-gray-800 min-h-screen font-lufga">
       <header
-        className={`sticky top-0 z-50 transition-all duration-300 ${
-          isScrolled ? "bg-white shadow-lg" : "bg-transparent"
-        }`}
+        className={`sticky top-0 z-50 transition-all duration-300 ${isScrolled ? "bg-white shadow-lg" : "bg-transparent"
+          }`}
       >
         <div className="container mx-auto px-4 py-4 flex justify-between items-center">
           <motion.div
@@ -236,7 +232,7 @@ export default function LightPortfolio({ isDarkMode, toggleDarkMode }: Props) {
           >
             <span className="text-blue-600 font-bold text-2xl">IB</span>
             <span className="ml-2 text-gray-800 font-medium text-xl">
-              Donald Jepheson
+              Jason Wei
             </span>
           </motion.div>
           <div className="flex items-center space-x-4">
@@ -304,15 +300,13 @@ export default function LightPortfolio({ isDarkMode, toggleDarkMode }: Props) {
             >
               <h1 className="text-4xl md:text-6xl font-bold mb-4">
                 <span className="text-gray-800">Hi, I'm </span>
-                <span className="text-blue-600">Donald Jepheson</span>
+                <span className="text-blue-600">Jason Wei</span>
               </h1>
               <p className="text-xl md:text-2xl text-gray-600 mb-6">
-                Fullstack Developer & blockchain Engineer
+                Software Engineer & Fullstack Developer
               </p>
               <p className="text-gray-600 mb-8 text-lg max-w-lg">
-                Building scalable applications with modern technologies. From
-                frontend interfaces to robust backend systems and DevOps
-                pipelines.
+                Software developer with 10+ years of experience specializing in full-stack web and mobile development, eCommerce solutions and cloud-based systems.
               </p>
               <div className="flex space-x-4">
                 <motion.button
@@ -603,11 +597,10 @@ export default function LightPortfolio({ isDarkMode, toggleDarkMode }: Props) {
                     href={link.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`px-4 py-2 rounded-full flex items-center text-sm transition-all duration-300 ${
-                      i === 0
+                    className={`px-4 py-2 rounded-full flex items-center text-sm transition-all duration-300 ${i === 0
                         ? "bg-blue-600 text-white hover:bg-blue-700"
                         : "border border-blue-600 text-blue-600 hover:bg-blue-50"
-                    }`}
+                      }`}
                     whileHover={{ scale: 1.05 }}
                   >
                     {link.label}{" "}

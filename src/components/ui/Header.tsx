@@ -34,10 +34,10 @@ const Header: React.FC<HeaderProps> = ({
       <div className="container mx-auto px-4 py-4 flex justify-between items-center">
         <div className="flex items-center">
           <span className="text-green-500 font-bold text-xl md:text-2xl">
-            DJ
+            JW
           </span>
           <span className="ml-2 text-white font-light text-lg md:text-xl">
-            Donald Jepheson
+            Jason Wei
           </span>
         </div>
         <button

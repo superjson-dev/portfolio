@@ -17,15 +17,13 @@ const HeroSection: React.FC<HeroSectionProps> = ({ setMobileMenuOpen }) => {
           <div className="md:w-3/5 mb-8 md:mb-0">
             <h1 className="text-4xl md:text-6xl font-bold mb-4">
               <span className="text-white">Hi, I'm </span>
-              <span className="text-green-500">Donald Jepheson</span>
+              <span className="text-green-500">Jason Wei</span>
             </h1>
             <p className="text-xl md:text-2xl text-gray-300 mb-6">
-              Fullstack Developer & Blockchain Engineer
+              Software Engineer & Fullstack Developer
             </p>
             <p className="text-gray-400 mb-8 text-lg">
-              Building scalable applications with modern technologies. From
-              frontend interfaces to robust backend systems and finance dapps.
-              On top of that, I majored in game developement.
+              Software developer with 10+ years of experience specializing in full-stack web and mobile development, eCommerce solutions, and cloud-based systems.
             </p>
             <div className="flex space-x-4">
               <button

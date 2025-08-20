@@ -34,7 +34,7 @@ const ProjectSection = () => {
                 "- Removes unused images not associated with any containers",
               ],
               tech: ["GitHub Actions", "Docker", "SSH", "Shell Scripting", "DevOps"],
-              links: [{ href: "https://github.com/ikramBagban/docker-pruner", label: "View Action" }],
+              // links: [{ href: "https://github.com/ikramBagban/docker-pruner", label: "View Action" }],
             },
           ].map((project, index) => (
             <div
@@ -56,7 +56,7 @@ const ProjectSection = () => {
                     ))}
                   </div>
                   <div className="flex items-center gap-3 mt-3">
-                    {project.links.map((link, i) => (
+                    {/* {project.links.map((link, i) => (
                       <a
                         key={i}
                         href={link.href}
@@ -70,7 +70,7 @@ const ProjectSection = () => {
                       >
                         {link.label} {link.icon ? <link.icon size={14} className="ml-1" /> : <ExternalLink size={14} className="ml-1" />}
                       </a>
-                    ))}
+                    ))} */}
                   </div>
                 </div>
               </div>

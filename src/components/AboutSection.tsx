@@ -1,6 +1,6 @@
 import { SectionHeader } from "./ui/SectionHeader";
 
-import { Code2, Server, Cloud } from "lucide-react";
+import { Code2, Server, Cloud, BlocksIcon } from "lucide-react";
 
 const AboutSection = () => {
   return (
@@ -13,19 +13,25 @@ const AboutSection = () => {
               icon: Code2,
               title: "Frontend Development",
               description:
-                "Building responsive and interactive user interfaces using React, Next.js, and modern CSS frameworks like Tailwind.",
+                "Building responsive, user-friendly, and high-performance interfaces using React, Vue.js, Angular, and Next.js. With a strong focus on UI/UX, I implement modern design systems and frameworks such as Tailwind CSS and Ant Design, ensuring seamless experiences across devices",
             },
             {
               icon: Server,
               title: "Backend Development",
               description:
-                "Developing robust APIs and server-side applications using Node.js, TypeScript, and various database technologies.",
+                "Developing robust and scalable APIs, microservices, and enterprise-grade platforms using Node.js, Django, ASP.NET Core, and Laravel. I’m experienced with SQL and NoSQL databases (PostgreSQL, MySQL, MongoDB, Oracle) and cloud environments like AWS, Azure, and GCP.",
             },
             {
               icon: Cloud,
+              title: "CRM & eCommerce Solutions",
+              description:
+                "developing CRM platforms (HubSpot, Creatio) and eCommerce stores (Shopify, WordPress, Webflow). From theme customization to automation of workflows and conversion optimization, I help businesses scale online efficiently",
+            },
+            {
+              icon: BlocksIcon,
               title: "Blockchain Engineering",
               description:
-                "Implementing token and wallet, stacking, and lending/borrowing strategy, uniswap V2 & V3, curve finance and so on",
+                "Implementing DApps, smart contracts, and DeFi protocols, including token development, wallet integrations, staking, lending/borrowing strategies, and decentralized exchanges (Uniswap V2/V3, Curve Finance). I also integrate smart contracts (Solidity, Ethereum) with frontends built in Next.js + TypeScript",
             },
           ].map((item, index) => (
             <div
@@ -44,14 +50,10 @@ const AboutSection = () => {
         </div>
         <div className="mt-12 bg-black p-6 rounded-xl border border-green-900/30">
           <p className="text-gray-300 mb-4">
-            I'm a fullstack developer and blockchain engineer based in Aurangabad,
-            Maharashtra. I specialize in building scalable web applications with
-            modern technologies and implementing efficient deployment pipelines.
+            I’m a Full-Stack Developer with over 10 years of experience in web, mobile, and blockchain development. From rebuilding legacy systems with MERN to creating custom real estate and eCommerce platforms, I bring end-to-end expertise — from concept and design to deployment and ongoing optimization.
           </p>
           <p className="text-gray-300">
-            With experience in both frontend and backend development, as well as
-            Dapps practices, I bring a comprehensive approach to software
-            development, from concept to deployment and maintenance.
+            With a strong foundation in frontend, backend, and emerging blockchain technologies, I aim to deliver high-quality, scalable solutions that meet both technical and business goals.
           </p>
         </div>
       </div>

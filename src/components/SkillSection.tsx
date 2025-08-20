@@ -1,7 +1,7 @@
 import { SectionHeader } from "./ui/SectionHeader";
 import { TechTag } from "./ui/TechTag";
 
-import { Code2, Server, Cloud } from "lucide-react";
+import { Code2, Server, Database, Cloud, BlocksIcon } from "lucide-react";
 const SkillSection = () => {
   return (
     <section id="skills" className="py-16 bg-black">
@@ -13,30 +13,49 @@ const SkillSection = () => {
               title: "Frontend",
               icon: Code2,
               skills: [
-                "HTML",
-                "CSS",
-                "JavaScript",
-                "TypeScript",
-                "React.js",
-                "React Native",
+                "React",
+                "Vue",
+                "Angular",
                 "Next.js",
-                "Tailwind CSS",
+                "Redux",
+                "Flutter",
+                "React Native",
               ],
             },
             {
               title: "Backend",
               icon: Server,
-              skills: ["Node.js", "PostgreSQL", "Prisma", "Redis", "Kafka"],
+              skills: ["Node.js", "Django", "Laravel", ".NET Core"],
             },
             {
-              title: "Blockchain",
+              title: "Databases",
+              icon: Database,
+              skills: [
+                "PostgreSQL",
+                "MySQL",
+                "MongoDB",
+                "Oracle",
+              ],
+            },
+            {
+              title: "DevOps & Cloud",
               icon: Cloud,
               skills: [
-                "stacking",
-                "lending/borrowing",
-                "uniswap v2 & v3",
-                "Curve finance",
-                "Compound",
+                "AWS",
+                "Azure",
+                "GCP",
+                "Docker",
+                "Kubernetes",
+                "CI/CD"
+              ],
+            },
+            {
+              title: "Others",
+              icon: BlocksIcon,
+              skills: [
+                "GraphQL",
+                "REST APIs",
+                "Blockchain(Solidity, Ethereum)",
               ],
             },
           ].map((category, index) => (

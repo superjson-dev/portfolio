@@ -17,30 +17,23 @@ export const NAV_ITEMS = [
 export const SOCIAL_LINKS = [
   {
     name: "GitHub",
-    href: "https://github.com/donaldjepheson",
+    href: "https://github.com/devcoder111",
     icon: Github,
-    username: "donaldjepheson",
-    highlighted: true,
-  },
-  {
-    name: "X",
-    href: "https://twitter.com/Ikram_Bagban",
-    icon: Twitter,
-    username: "@Donald_Jepheson",
+    username: "jasonwei",
     highlighted: true,
   },
   {
     name: "Email",
-    href: "mailto:donaldjepheson@gmail.com",
+    href: "rklp2023@gmail.com",
     icon: Mail,
-    username: "donaldjepheson@gmail.com",
+    username: "rklp2023@gmail.com",
     highlighted: false,
   },
-  {
-    name: "LinkedIn",
-    href: "https://www.linkedin.com/in/ikram-bagban-254a57243/",
-    icon: Linkedin,
-    username: "donald-jepheson",
-    highlighted: false,
-  },
+  // {
+  //   name: "LinkedIn",
+  //   href: "https://www.linkedin.com/in/ikram-bagban-254a57243/",
+  //   icon: Linkedin,
+  //   username: "jasonwei",
+  //   highlighted: false,
+  // },
 ];
